@@ -1,0 +1,96 @@
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Compression Tool</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      text-align: center;
+    }
+    #upload-section, #preview-section {
+      margin-bottom: 20px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+  </style>
+</head>
+<body>
+  <h1>Simple Image Compression Tool</h1>
+
+  <div id="upload-section">
+    <input type="file" id="imageInput" accept="image/*">
+  </div>
+
+  <div id="preview-section">
+    <h3>Compressed Image Preview</h3>
+    <canvas id="canvas"></canvas>
+    <p>
+      <button id="downloadBtn" style="display:none;">Download Compressed Image</button>
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html> -->
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Compression Tool</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 20px;
+      text-align: center;
+    }
+    #upload-section, #preview-section {
+      margin-bottom: 20px;
+    }
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+    .size-info {
+      margin: 10px 0;
+      font-size: 16px;
+      font-weight: bold;
+    }
+  </style>
+</head>
+<body>
+  <h1>Simple Image Compression Tool</h1>
+
+  <!-- Upload Section -->
+  <div id="upload-section">
+    <input type="file" id="imageInput" accept="image/*">
+  </div>
+
+  <!-- Preview Section -->
+  <div id="preview-section">
+    <h3>Compressed Image Preview</h3>
+    <canvas id="canvas"></canvas>
+    <div id="size-info">
+      <p class="size-info" id="originalSize">Original Size: </p>
+      <p class="size-info" id="compressedSize">Compressed Size: </p>
+    </div>
+    <p>
+      <button id="downloadBtn" style="display:none;">Download Compressed Image</button>
+    </p>
+  </div>
+
+  <!-- JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
